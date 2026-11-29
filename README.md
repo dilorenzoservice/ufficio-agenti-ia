@@ -87,6 +87,23 @@ La versione 0.11, «Palazzo in regia», è uscita a fine novembre 2026 e porta:
   <br><sub>Gli uffici dei piani Siti web, Materiali e YouTube.</sub>
 </p>
 
+## In arrivo
+
+La 0.11 è la versione di oggi. Per le prossime stiamo provando queste idee: entrano solo quelle che funzionano
+bene su un computer normale, e quando sono pronte arrivano con il pulsante **Aggiorna**.
+
+- **Clip video più belle.** Un modello nuovo per le clip create dall'IA (Wan 2.2), se regge su una scheda video
+  da 12 GB.
+- **Montaggi più vari.** Reel e video YouTube con più stacchi, titoli ed effetti, presi dal catalogo di blocchi
+  di HyperFrames.
+- **Video montati dagli agenti.** Il team taglia e monta i video da solo, con un programma di montaggio pensato
+  per essere usato dagli agenti.
+- **L'ufficio sempre acceso.** Gli agenti lavorano su un tuo server anche a computer spento, e al mattino trovi
+  le consegne pronte.
+
+Sono idee in prova, non promesse con una data. Hai un'idea o ti manca qualcosa? Apri una
+[segnalazione](https://github.com/dilorenzoservice/ufficio-agenti-ia/issues).
+
 ## Requisiti
 
 - **Windows 10 o 11** a 64 bit.
